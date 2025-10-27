@@ -1,0 +1,25 @@
+# 🌸 Positive Vibes Generator 🌸
+# Author: Minal Prasad
+# Hacktoberfest 2025 contribution
+
+import random
+import datetime
+
+# List of motivational quotes
+quotes = [
+    "🌻 Believe in yourself — you are stronger than you think!",
+    "✨ Every day is a fresh start, make it shine.",
+    "🌈 You are doing great — just keep going!",
+    "💪 Mistakes are proof that you’re trying.",
+    "🌟 Keep learning, keep growing, keep glowing!",
+    "🌸 Small progress is still progress — be proud!"
+]
+
+# Print the quote beautifully
+print("\n-----------------------------------------")
+print("        🌸 Positive Vibes Generator 🌸")
+print("-----------------------------------------")
+print(f" {random.choice(quotes)} ")
+print(f"\nGenerated on: {datetime.datetime.now().strftime('%Y-%m-%d %H:%M:%S')}")
+print("-----------------------------------------\n")
+
